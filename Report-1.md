@@ -83,4 +83,5 @@
 * Created tables, services, controllers and repositories for authorization.
 * Played poker.
 
+**We need some public server. :(**
 **Natalja asks for help: I need help from a person, who understands Spring. We would have a nice conversation.**
