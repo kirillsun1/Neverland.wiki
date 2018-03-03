@@ -1,4 +1,10 @@
 # User stories
+
+Deadline: 06.03.2018 22:00
+Kirill is responsible for Android project.
+Konstantin is responsible for iOS project.
+Natalja is responsible for Spring server.
+
 ## Auth / Registration 
 ### As a user I want to be able to create account.
 * Create GUI for register. **Complexity: 1/2**
