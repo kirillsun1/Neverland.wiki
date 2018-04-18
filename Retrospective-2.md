@@ -9,5 +9,5 @@ What was good:
 
 What was bad:
 
-* It was hard to write tests.
-* Some features we want to add are not clear to us. 
+* It was hard to write tests. (Started writing tests too late, it was hard to test Spring app, because we have small experience.)
+* Some features we want to add are not clear to us. (We are not sure, how some features should look in final version.)
